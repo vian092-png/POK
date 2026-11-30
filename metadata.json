@@ -1,0 +1,6 @@
+{
+  "name": "GO DEX – 포켓몬 GO 통합 도감",
+  "description": "모든 포켓몬, 하나의 도감. 포켓몬 GO 타입 상성, 레이드 공략, 검색식 생성, 육성 가이드 및 컬렉션 관리.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
